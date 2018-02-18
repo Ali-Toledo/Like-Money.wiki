@@ -22,4 +22,6 @@ We Need Decentralize Open Source Currency In All Platforms For Changing The Worl
 
 #Like Money 👍
 
+#LMX(👍)
+
 OWNER OF THE IDEA :  https://www.linkedin.com/in/alireza-vosough-12206064/
