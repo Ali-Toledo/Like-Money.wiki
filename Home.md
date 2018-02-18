@@ -1,8 +1,8 @@
 Welcome to the Like-Money wiki!
 
-                                             👍 Like Money 👍
+                                         👍 Like Money 👍
 
-                                 Financial And Communication Industry Activities
+                              Financial And Communication Industry Activities
 
 
 ✔ Earn Money By 👍
